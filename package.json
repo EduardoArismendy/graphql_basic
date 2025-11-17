@@ -7,9 +7,12 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
+    "compile": "tsc",
+    "start": "ts-node ./src/index.ts",
     "dev": "nodemon src/index.ts --exec ts-node src/index.ts -e ts,graphql"
   },
   "dependencies": {
+    "@graphql-tools/utils": "^10.10.3",
     "apollo-server-express": "^3.13.0",
     "cors": "^2.8.5",
     "express": "^4.21.2",
